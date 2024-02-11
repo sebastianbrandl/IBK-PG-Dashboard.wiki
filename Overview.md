@@ -10,6 +10,7 @@ Future versions might include:
 * separate comparision page (similar to current website)
 * add Seefeld (https://seefeld.panomax.com/joch)
 * adjust and rework windy and meteoblue chart widgets
+* change ÖBB widget station and maybe add the J-line at Marktplatz
 
 
 thx @michaelsoellner for uploading my site when I had no github :)
