@@ -8,6 +8,8 @@ Future versions might include:
 * clicking at these depictions should show a more detailed overview of the weather (and thermal prognose) at the station (like the current figures).
 * more/better webcame angles of the launch sites (trying to not make it too crowded)
 * separate comparision page (similar to current website)
+* add Seefeld (https://seefeld.panomax.com/joch)
+* adjust and rework windy and meteoblue chart widgets
 
 
 thx @michaelsoellner for uploading my site when I had no github :)
